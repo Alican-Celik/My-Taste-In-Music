@@ -1,0 +1,1676 @@
+{
+  "1000533": {
+    "loc_id": "loc_31900",
+    "continent": "Europe",
+    "country": "Switzerland",
+    "city": "Baden"
+  },
+  "100183": {
+    "loc_id": "loc_208",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Sheffield"
+  },
+  "1003909": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1015684": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "1015685": {
+    "loc_id": "loc_12530",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "Eskişehir"
+  },
+  "1015686": {
+    "loc_id": "loc_952",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Berlin"
+  },
+  "1015689": {
+    "loc_id": "loc_117594",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "Balıkesir"
+  },
+  "1015690": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "1015695": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "101856": {
+    "loc_id": "loc_16529",
+    "continent": "Europe",
+    "country": "Italy",
+    "city": "Canosa di Puglia"
+  },
+  "1024013": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1030939": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1041258": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "104128": {
+    "loc_id": "loc_332",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Canterbury"
+  },
+  "1041913": {
+    "loc_id": "loc_221",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Kansas City"
+  },
+  "10467": {
+    "loc_id": "loc_12642",
+    "continent": "Asia",
+    "country": "Japan",
+    "city": "Ichikawa"
+  },
+  "10530": {
+    "loc_id": "loc_979",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Reading"
+  },
+  "1058912": {
+    "loc_id": "loc_3759",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Köln"
+  },
+  "1061108": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1079083": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1087676": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "1087677": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1097263": {
+    "loc_id": "loc_8877",
+    "continent": "Europe",
+    "country": "Hungary",
+    "city": "Budapest"
+  },
+  "1108713": {
+    "loc_id": "loc_28759",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Omsk"
+  },
+  "1114387": {
+    "loc_id": "loc_169",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Brooklyn"
+  },
+  "1114429": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "1115436": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "11209": {
+    "loc_id": "loc_151746",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Zaluch 'e"
+  },
+  "1126": {
+    "loc_id": "loc_118",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Dumbarton"
+  },
+  "1144027": {
+    "loc_id": "loc_22249",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Pfaffenhofen an der Ilm"
+  },
+  "1151691": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "115800": {
+    "loc_id": "loc_13208",
+    "continent": "Europe",
+    "country": "Sweden",
+    "city": "Stockholm"
+  },
+  "1158612": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1159727": {
+    "loc_id": "loc_312",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Tours"
+  },
+  "1159730": {
+    "loc_id": "loc_312",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Tours"
+  },
+  "1166606": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1166607": {
+    "loc_id": "loc_8965",
+    "continent": "Asia",
+    "country": "China",
+    "city": "Chengdu"
+  },
+  "1166608": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1171889": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "118122": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "120166": {
+    "loc_id": "loc_149",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Amiens"
+  },
+  "121809": {
+    "loc_id": "loc_6470",
+    "continent": "Europe",
+    "country": "Bulgaria",
+    "city": "Stara Zagora"
+  },
+  "1219137": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "123803": {
+    "loc_id": "loc_99483",
+    "continent": "Asia",
+    "country": "Iraq",
+    "city": "Kut"
+  },
+  "1244": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "1258348": {
+    "loc_id": "loc_5154",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Lancaster"
+  },
+  "1260177": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "1269914": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1272564": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1277": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "1277337": {
+    "loc_id": "loc_144582",
+    "continent": "Africa",
+    "country": "Ethiopia",
+    "city": "Ādīs Ābeba"
+  },
+  "128266": {
+    "loc_id": "loc_29",
+    "continent": "Asia",
+    "country": "Japan",
+    "city": "Tokyo"
+  },
+  "128561": {
+    "loc_id": "loc_8590",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "Ankara"
+  },
+  "1290753": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1313378": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1328078": {
+    "loc_id": "loc_2062",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Croydon"
+  },
+  "137417": {
+    "loc_id": "loc_39",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Philadelphia"
+  },
+  "137423": {
+    "loc_id": "loc_52",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Los Angeles"
+  },
+  "137437": {
+    "loc_id": "loc_1488",
+    "continent": "Europe",
+    "country": "Austria",
+    "city": "Wien"
+  },
+  "1386427": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "139111": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1409062": {
+    "loc_id": "loc_11",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Paris"
+  },
+  "142173": {
+    "loc_id": "loc_8877",
+    "continent": "Europe",
+    "country": "Hungary",
+    "city": "Budapest"
+  },
+  "142191": {
+    "loc_id": "loc_952",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Berlin"
+  },
+  "142193": {
+    "loc_id": "loc_28463",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Fontmell Magna"
+  },
+  "142216": {
+    "loc_id": "loc_70",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Liverpool"
+  },
+  "1460553": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1469824": {
+    "loc_id": "loc_2481",
+    "continent": "Europe",
+    "country": "Italy",
+    "city": "Genova"
+  },
+  "1469827": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "1491724": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "153358": {
+    "loc_id": "loc_6006",
+    "continent": "Asia",
+    "country": "Iran",
+    "city": "Tehran"
+  },
+  "15647": {
+    "loc_id": "loc_36984",
+    "continent": "Europe",
+    "country": "Latvia",
+    "city": "Rīga"
+  },
+  "156620": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "156621": {
+    "loc_id": "loc_433",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Cambridge"
+  },
+  "1579": {
+    "loc_id": "loc_1326",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Huntington Beach"
+  },
+  "15867": {
+    "loc_id": "loc_12535",
+    "continent": "Asia",
+    "country": "India",
+    "city": "Allahabad"
+  },
+  "1593880": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "159497": {
+    "loc_id": "loc_221",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Kansas City"
+  },
+  "16": {
+    "loc_id": "loc_10",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Seattle"
+  },
+  "1605026": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "161725": {
+    "loc_id": "loc_194",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Stuttgart"
+  },
+  "16702": {
+    "loc_id": "loc_463",
+    "continent": "Europe",
+    "country": "Austria",
+    "city": "Salzburg"
+  },
+  "1687367": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "173139": {
+    "loc_id": "loc_52",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Los Angeles"
+  },
+  "17351": {
+    "loc_id": "loc_30432",
+    "continent": "North America",
+    "country": "Puerto Rico",
+    "city": "Santurce"
+  },
+  "1744231": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "174447": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "1786663": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "182556": {
+    "loc_id": "loc_16860",
+    "continent": "Asia",
+    "country": "India",
+    "city": "Jodhpur"
+  },
+  "18585": {
+    "loc_id": "loc_161",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Nashville"
+  },
+  "187172": {
+    "loc_id": "loc_643",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Moscow"
+  },
+  "19031": {
+    "loc_id": "loc_1442",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Lawrence"
+  },
+  "1925": {
+    "loc_id": "loc_52",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Los Angeles"
+  },
+  "200399": {
+    "loc_id": "loc_11",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Paris"
+  },
+  "2027639": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "203031": {
+    "loc_id": "loc_2051",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Crewkerne"
+  },
+  "2037158": {
+    "loc_id": "loc_157",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Houston"
+  },
+  "20382": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "208434": {
+    "loc_id": "loc_106",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Oakland"
+  },
+  "21975": {
+    "loc_id": "loc_9140",
+    "continent": "North America",
+    "country": "United States",
+    "city": "South Gate"
+  },
+  "223": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "227203": {
+    "loc_id": "loc_666",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "227989": {
+    "loc_id": "loc_2711",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Saint Petersburg"
+  },
+  "227990": {
+    "loc_id": "loc_10462",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Thionville"
+  },
+  "227991": {
+    "loc_id": "loc_4721",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Baden-Baden"
+  },
+  "22886": {
+    "loc_id": "loc_140",
+    "continent": "South America",
+    "country": "Brazil",
+    "city": "Belo Horizonte"
+  },
+  "231": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "2422": {
+    "loc_id": "loc_157",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Houston"
+  },
+  "243832": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "255489": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "258765": {
+    "loc_id": "loc_35237",
+    "continent": "Asia",
+    "country": "China",
+    "city": "Fenghua"
+  },
+  "260631": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "262370": {
+    "loc_id": "loc_1127",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Middlesbrough"
+  },
+  "263": {
+    "loc_id": "loc_3759",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Köln"
+  },
+  "2654": {
+    "loc_id": "loc_110",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "Toronto"
+  },
+  "265684": {
+    "loc_id": "loc_96716",
+    "continent": "Africa",
+    "country": "Ethiopia",
+    "city": "Debre Birhan"
+  },
+  "271875": {
+    "loc_id": "loc_10001",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Dresden"
+  },
+  "274055": {
+    "loc_id": "loc_1486",
+    "continent": "Europe",
+    "country": "Italy",
+    "city": "Roma"
+  },
+  "275": {
+    "loc_id": "loc_1379",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Nogales"
+  },
+  "2761": {
+    "loc_id": "loc_262",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "Montréal"
+  },
+  "27676": {
+    "loc_id": "loc_1488",
+    "continent": "Europe",
+    "country": "Austria",
+    "city": "Wien"
+  },
+  "2773": {
+    "loc_id": "loc_87",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Baltimore"
+  },
+  "28050": {
+    "loc_id": "loc_96",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Chicago"
+  },
+  "283218": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "283767": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "28576": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "286": {
+    "loc_id": "loc_115",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Ann Arbor"
+  },
+  "2999": {
+    "loc_id": "loc_305",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Fort Worth"
+  },
+  "302971": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "303802": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "303832": {
+    "loc_id": "loc_50849",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Oswaldtwistle"
+  },
+  "304554": {
+    "loc_id": "loc_21",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Milwaukee"
+  },
+  "304555": {
+    "loc_id": "loc_205",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Pittsburgh"
+  },
+  "304556": {
+    "loc_id": "loc_10732",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Davenport"
+  },
+  "30550": {
+    "loc_id": "loc_1126",
+    "continent": "North America",
+    "country": "United States",
+    "city": "White Plains"
+  },
+  "306341": {
+    "loc_id": "loc_2711",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Saint Petersburg"
+  },
+  "3096": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "31603": {
+    "loc_id": "loc_8877",
+    "continent": "Europe",
+    "country": "Hungary",
+    "city": "Budapest"
+  },
+  "31612": {
+    "loc_id": "loc_20440",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Le Havre"
+  },
+  "31881": {
+    "loc_id": "loc_4037",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Atlantic City"
+  },
+  "3213": {
+    "loc_id": "loc_205",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Pittsburgh"
+  },
+  "321568": {
+    "loc_id": "loc_129381",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "Aşkale"
+  },
+  "3216": {
+    "loc_id": "loc_106",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Oakland"
+  },
+  "32318": {
+    "loc_id": "loc_42355",
+    "continent": "Africa",
+    "country": "Morocco",
+    "city": "Jajouka"
+  },
+  "32338": {
+    "loc_id": "loc_4778",
+    "continent": "Asia",
+    "country": "India",
+    "city": "Jammu"
+  },
+  "323956": {
+    "loc_id": "loc_4369",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Malibu"
+  },
+  "3258": {
+    "loc_id": "loc_52",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Los Angeles"
+  },
+  "331900": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "335135": {
+    "loc_id": "loc_9623",
+    "continent": "South America",
+    "country": "Venezuela",
+    "city": "Barquisimeto"
+  },
+  "336912": {
+    "loc_id": "loc_1469",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Springfield"
+  },
+  "3440": {
+    "loc_id": "loc_12354",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Kerpen"
+  },
+  "344906": {
+    "loc_id": "loc_35833",
+    "continent": "Europe",
+    "country": "Poland",
+    "city": "Radom"
+  },
+  "3452": {
+    "loc_id": "loc_110",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "Toronto"
+  },
+  "34607": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "3476": {
+    "loc_id": "loc_10",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Seattle"
+  },
+  "350374": {
+    "loc_id": "loc_2127",
+    "continent": "Asia",
+    "country": "Japan",
+    "city": "Sendai"
+  },
+  "3516": {
+    "loc_id": "loc_1537",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Avignon"
+  },
+  "3520": {
+    "loc_id": "loc_114816",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Engels"
+  },
+  "360133": {
+    "loc_id": "loc_9416",
+    "continent": "Europe",
+    "country": "Monaco",
+    "city": "Monaco"
+  },
+  "360223": {
+    "loc_id": "loc_528",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "München"
+  },
+  "36102": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "36252": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "364266": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "365601": {
+    "loc_id": "loc_31431",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Penn"
+  },
+  "3688": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "3704": {
+    "loc_id": "loc_117244",
+    "continent": "Europe",
+    "country": "Russia",
+    "city": "Lomonosov"
+  },
+  "3783": {
+    "loc_id": "loc_13208",
+    "continent": "Europe",
+    "country": "Sweden",
+    "city": "Stockholm"
+  },
+  "38022": {
+    "loc_id": "loc_23584",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Waban"
+  },
+  "381": {
+    "loc_id": "loc_201",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Washington"
+  },
+  "3850": {
+    "loc_id": "loc_927",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Cheraw"
+  },
+  "385363": {
+    "loc_id": "loc_20744",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Bamberg"
+  },
+  "38871": {
+    "loc_id": "loc_594",
+    "continent": "North America",
+    "country": "Jamaica",
+    "city": "Kingston"
+  },
+  "3934": {
+    "loc_id": "loc_131",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Indianapolis"
+  },
+  "395462": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "395512": {
+    "loc_id": "loc_34",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Detroit"
+  },
+  "39650": {
+    "loc_id": "loc_106",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Oakland"
+  },
+  "4016": {
+    "loc_id": "loc_1397",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Allentown"
+  },
+  "4026": {
+    "loc_id": "loc_183",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Queens"
+  },
+  "404703": {
+    "loc_id": "loc_29",
+    "continent": "Asia",
+    "country": "Japan",
+    "city": "Tokyo"
+  },
+  "405351": {
+    "loc_id": "loc_78552",
+    "continent": "Europe",
+    "country": "Lithuania",
+    "city": "Šiauliai"
+  },
+  "405353": {
+    "loc_id": "loc_1646",
+    "continent": "Europe",
+    "country": "Lithuania",
+    "city": "Vilnius"
+  },
+  "406786": {
+    "loc_id": "loc_1488",
+    "continent": "Europe",
+    "country": "Austria",
+    "city": "Wien"
+  },
+  "406792": {
+    "loc_id": "loc_6781",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Freiburg im Breisgau"
+  },
+  "408370": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "412903": {
+    "loc_id": "loc_337",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Frankfurt am Main"
+  },
+  "413191": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "42254": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "4277": {
+    "loc_id": "loc_1480",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Manhattan"
+  },
+  "430173": {
+    "loc_id": "loc_54",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Manchester"
+  },
+  "4352": {
+    "loc_id": "loc_717",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Little Rock"
+  },
+  "43553": {
+    "loc_id": "loc_840",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Hastings"
+  },
+  "4359": {
+    "loc_id": "loc_293",
+    "continent": "South America",
+    "country": "Brazil",
+    "city": "Rio de Janeiro"
+  },
+  "438629": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "44209": {
+    "loc_id": "loc_143",
+    "continent": "Europe",
+    "country": "Poland",
+    "city": "Warszawa"
+  },
+  "44439": {
+    "loc_id": "loc_5880",
+    "continent": "Europe",
+    "country": "Spain",
+    "city": "Las Palmas de Gran Canaria"
+  },
+  "4500": {
+    "loc_id": "loc_52",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Los Angeles"
+  },
+  "456285": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "465917": {
+    "loc_id": "loc_2942",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "New Westminster"
+  },
+  "47736": {
+    "loc_id": "loc_499",
+    "continent": "Africa",
+    "country": "Egypt",
+    "city": "Alexandria"
+  },
+  "477844": {
+    "loc_id": "loc_125799",
+    "continent": "Europe",
+    "country": "Slovenia",
+    "city": "Kanal ob Soči"
+  },
+  "4830": {
+    "loc_id": "loc_169",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Brooklyn"
+  },
+  "4834": {
+    "loc_id": "loc_15799",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Newland"
+  },
+  "495425": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "4960": {
+    "loc_id": "loc_39569",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "City of Westminster"
+  },
+  "5": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "500287": {
+    "loc_id": "loc_24520",
+    "continent": "Europe",
+    "country": "Denmark",
+    "city": "København"
+  },
+  "5080": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "5083": {
+    "loc_id": "loc_397",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Camberwell"
+  },
+  "5156": {
+    "loc_id": "loc_3039",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Chehalis"
+  },
+  "518854": {
+    "loc_id": "loc_1488",
+    "continent": "Europe",
+    "country": "Austria",
+    "city": "Wien"
+  },
+  "522336": {
+    "loc_id": "loc_2446",
+    "continent": "Asia",
+    "country": "China",
+    "city": "Beijing"
+  },
+  "535928": {
+    "loc_id": "loc_11",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Paris"
+  },
+  "53880": {
+    "loc_id": "loc_1313",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Pomona"
+  },
+  "5393": {
+    "loc_id": "loc_952",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Berlin"
+  },
+  "544956": {
+    "loc_id": "loc_7441",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Rutherford"
+  },
+  "5541": {
+    "loc_id": "loc_1037",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Sevenoaks"
+  },
+  "5624": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "56374": {
+    "loc_id": "loc_191",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Providence"
+  },
+  "57": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "57164": {
+    "loc_id": "loc_183",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Queens"
+  },
+  "576842": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "57787": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "58308": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "58492": {
+    "loc_id": "loc_39",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Philadelphia"
+  },
+  "635717": {
+    "loc_id": "loc_117591",
+    "continent": "Europe",
+    "country": "Ukraine",
+    "city": "Kharkiv"
+  },
+  "635720": {
+    "loc_id": "loc_194",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Stuttgart"
+  },
+  "67316": {
+    "loc_id": "loc_952",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Berlin"
+  },
+  "6841": {
+    "loc_id": "loc_23",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Memphis"
+  },
+  "6866": {
+    "loc_id": "loc_919",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Boulder"
+  },
+  "699743": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "7023": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "7027": {
+    "loc_id": "loc_74435",
+    "continent": "Asia",
+    "country": "Japan",
+    "city": "Oiso"
+  },
+  "7093": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "7109": {
+    "loc_id": "loc_35527",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Remscheid"
+  },
+  "716456": {
+    "loc_id": "loc_29517",
+    "continent": "Europe",
+    "country": "Poland",
+    "city": "Kraków"
+  },
+  "72630": {
+    "loc_id": "loc_1091",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Wellingborough"
+  },
+  "729858": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "734785": {
+    "loc_id": "loc_620",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "city": "Amsterdam"
+  },
+  "738": {
+    "loc_id": "loc_110",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "Toronto"
+  },
+  "752327": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "752815": {
+    "loc_id": "loc_50757",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İzmit"
+  },
+  "756617": {
+    "loc_id": "loc_1747",
+    "continent": "Europe",
+    "country": "Italy",
+    "city": "Firenze"
+  },
+  "757433": {
+    "loc_id": "loc_29517",
+    "continent": "Europe",
+    "country": "Poland",
+    "city": "Kraków"
+  },
+  "7636": {
+    "loc_id": "loc_158",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Boston"
+  },
+  "783766": {
+    "loc_id": "loc_13754",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Carol City"
+  },
+  "786801": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "811797": {
+    "loc_id": "loc_641",
+    "continent": "Europe",
+    "country": "Slovenia",
+    "city": "Ljubljana"
+  },
+  "826067": {
+    "loc_id": "loc_3014",
+    "continent": "Europe",
+    "country": "Italy",
+    "city": "Milano"
+  },
+  "834600": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "841813": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "844397": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "85": {
+    "loc_id": "loc_976",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "Woodbridge"
+  },
+  "85747": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "860766": {
+    "loc_id": "loc_686",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Lyon"
+  },
+  "86137": {
+    "loc_id": "loc_42355",
+    "continent": "Africa",
+    "country": "Morocco",
+    "city": "Jajouka"
+  },
+  "86376": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "8823": {
+    "loc_id": "loc_64239",
+    "continent": "Africa",
+    "country": "Nigeria",
+    "city": "Abeokuta"
+  },
+  "88871": {
+    "loc_id": "loc_1015",
+    "continent": "Europe",
+    "country": "Germany",
+    "city": "Halle"
+  },
+  "908536": {
+    "loc_id": "loc_80",
+    "continent": "North America",
+    "country": "United States",
+    "city": "New York"
+  },
+  "910783": {
+    "loc_id": "loc_6866",
+    "continent": "Europe",
+    "country": "Switzerland",
+    "city": "Bern"
+  },
+  "91111": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "9161": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "92298": {
+    "loc_id": "loc_4014",
+    "continent": "Asia",
+    "country": "Turkey",
+    "city": "İstanbul"
+  },
+  "923156": {
+    "loc_id": "loc_2988",
+    "continent": "Asia",
+    "country": "Georgia",
+    "city": "Tbilisi"
+  },
+  "92597": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "92666": {
+    "loc_id": "loc_82",
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "94029": {
+    "loc_id": "loc_620",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "city": "Amsterdam"
+  },
+  "957763": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "960180": {
+    "loc_id": "loc_1289",
+    "continent": "Europe",
+    "country": "Sweden",
+    "city": "Halmstad"
+  },
+  "960860": {
+    "loc_id": "loc_4801",
+    "continent": "Europe",
+    "country": "Switzerland",
+    "city": "Basel"
+  },
+  "96338": {
+    "loc_id": "loc_3584",
+    "continent": "Europe",
+    "country": "Ukraine",
+    "city": "Odessa"
+  },
+  "971591": {
+    "loc_id": "loc_335",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "Calgary"
+  },
+  "9728": {
+    "loc_id": "loc_9",
+    "continent": "North America",
+    "country": "Canada",
+    "city": "Vancouver"
+  },
+  "973727": {
+    "loc_id": "loc_8848",
+    "continent": "Asia",
+    "country": "Iran",
+    "city": "Shiraz"
+  },
+  "97548": {
+    "loc_id": "loc_272",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Toledo"
+  },
+  "982962": {
+    "loc_id": "loc_11",
+    "continent": "Europe",
+    "country": "France",
+    "city": "Paris"
+  },
+  "982968": {
+    "loc_id": "loc_53908",
+    "continent": "Europe",
+    "country": "Serbia",
+    "city": "Beograd"
+  },
+  "99005": {
+    "loc_id": null,
+    "continent": null,
+    "country": null,
+    "city": null
+  },
+  "995004": {
+    "loc_id": "loc_2644",
+    "continent": "North America",
+    "country": "United States",
+    "city": "Greenwich"
+  }
+}
