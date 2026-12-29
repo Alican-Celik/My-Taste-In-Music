@@ -24,3 +24,7 @@
     Something that I skipped in both of my approaches is that rym not only uses cloudflare but after that it runs it's own test therefore first having a dummy account and saving your cookies is almost a must. Then you will use these cookies in not only logging back into the site but occasional cloudflare checks not including captchas. Also there is a risk for you to get IP banned by cloudflare if you set wait time between requests too low.
 
     Scraping rym is a very exhausting struggle. I am not comfortable in sharing my scraped data due to rym's policies however I will leave you the code that I used to get the data and the json file that rym gives which is utilizedin order to do the scraping.
+
+## How did I get the geography data
+    The html file of the site at musicmap has a list of locations and artist id's and matches these locations to the id's. by parsing throug html code I first nested thelocation info and paired it with the artist ids then matched artist ids with given names. Then I tried to match as many of these with others in the data, but there
+    were ones that naming convention did not match and especially operas with a lot of contributers were effected by this so I just find the artists in the release records that had no matching artist id nor geography data and since all url's were resolved by this point I just scraped these urls and resolved the artist id's.
